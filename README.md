@@ -106,9 +106,9 @@ Citation
 If you use this work, please cite:
 @misc{ibm-moe-quant-2025,
   title={Quantized MoE Routing Instability: Reproducing and Extending IBM's Findings},
-  author={Your Name},
+  author={Fenggor},
   year={2025},
-  url={https://github.com/yourusername/ibm-moe-quant-clean}
+  url={https://github.com/Fenggor/ibm-moe-quant-clean}
 }
 
 Key Technical Contribution
